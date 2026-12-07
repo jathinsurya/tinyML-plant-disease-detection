@@ -1,0 +1,37 @@
+{
+  "arch": "mobilenetv2",
+  "img_size": 96,
+  "epochs_run": 3,
+  "train_time_sec": 96.7,
+  "final_val_accuracy": 0.9118,
+  "best_val_accuracy": 0.9118,
+  "model_size_bytes": 9632641,
+  "model_size_mb": 9.19,
+  "history": {
+    "loss": [
+      0.7751,
+      0.3618,
+      0.2947
+    ],
+    "accuracy": [
+      0.7106,
+      0.8674,
+      0.8925
+    ],
+    "val_loss": [
+      0.3889,
+      0.3035,
+      0.2563
+    ],
+    "val_accuracy": [
+      0.8529,
+      0.8922,
+      0.9118
+    ],
+    "lr": [
+      0.001,
+      0.001,
+      0.001
+    ]
+  }
+}

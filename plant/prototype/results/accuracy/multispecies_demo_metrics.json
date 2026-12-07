@@ -1,0 +1,91 @@
+{
+  "model": "multispecies_demo.keras",
+  "purpose": "experimental crop-and-disease demo; not validated for field use",
+  "training_images": 49,
+  "official_test_images": 11,
+  "species_training_images": {
+    "Apple": 16,
+    "Pepper": 16,
+    "Potato": 17
+  },
+  "accuracy": 0.0909,
+  "per_class": {
+    "Apple___Apple_scab": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Pepper___Bacterial_spot": 1
+      }
+    },
+    "Apple___Black_rot": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Potato___Late_blight": 1
+      }
+    },
+    "Apple___Cedar_apple_rust": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Potato___Early_blight": 1
+      }
+    },
+    "Apple___healthy": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Pepper___healthy": 1
+      }
+    },
+    "Potato___Early_blight": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Potato___Late_blight": 1
+      }
+    },
+    "Potato___Late_blight": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Potato___healthy": 1
+      }
+    },
+    "Potato___healthy": {
+      "samples": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Pepper___healthy": 1
+      }
+    },
+    "Pepper___Bacterial_spot": {
+      "samples": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "confusion": {
+        "Pepper___healthy": 2
+      }
+    },
+    "Pepper___healthy": {
+      "samples": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "confusion": {
+        "Apple___Black_rot": 1,
+        "Pepper___healthy": 1
+      }
+    }
+  },
+  "epochs_run": 9,
+  "original_tomato_model_sha256": "7979358092c506ac8c4fb5a8d0358a34841fbf5ea443af7f109d15d0001933d2",
+  "original_tomato_model_unchanged": true,
+  "test_source": "PlantVillage official color_test split"
+}

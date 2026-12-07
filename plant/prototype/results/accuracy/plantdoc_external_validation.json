@@ -1,0 +1,30 @@
+{
+  "dataset": "PlantDoc test subset",
+  "note": "Small external evaluation only; incompatible and ambiguous labels were excluded. Not used for training or model selection.",
+  "samples": 25,
+  "accuracy": 0.6,
+  "per_class": {
+    "Early_Blight": {
+      "samples": 9,
+      "correct": 6,
+      "accuracy": 0.6667,
+      "mean_confidence": 0.6862
+    },
+    "Late_Blight": {
+      "samples": 10,
+      "correct": 9,
+      "accuracy": 0.9,
+      "mean_confidence": 0.9344
+    },
+    "Leaf_Mold": {
+      "samples": 6,
+      "correct": 0,
+      "accuracy": 0.0,
+      "mean_confidence": 0.6628
+    }
+  },
+  "predicted_class_counts": {
+    "Early Blight": 12,
+    "Late Blight": 13
+  }
+}

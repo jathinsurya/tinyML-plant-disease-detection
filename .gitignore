@@ -1,0 +1,20 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Training data and downloaded datasets
+**/dataset/
+
+# Runtime data
+**/uploads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

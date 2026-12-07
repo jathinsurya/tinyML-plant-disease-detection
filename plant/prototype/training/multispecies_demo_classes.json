@@ -1,0 +1,76 @@
+{
+  "classes": [
+    {
+      "folder": "Apple___Apple_scab",
+      "source_folder": "Apple___Apple_scab",
+      "species": "Apple",
+      "disease": "Apple Scab",
+      "samples": 5,
+      "test_samples": 1
+    },
+    {
+      "folder": "Apple___Black_rot",
+      "source_folder": "Apple___Black_rot",
+      "species": "Apple",
+      "disease": "Black Rot",
+      "samples": 5,
+      "test_samples": 1
+    },
+    {
+      "folder": "Apple___Cedar_apple_rust",
+      "source_folder": "Apple___Cedar_apple_rust",
+      "species": "Apple",
+      "disease": "Cedar Apple Rust",
+      "samples": 5,
+      "test_samples": 1
+    },
+    {
+      "folder": "Apple___healthy",
+      "source_folder": "Apple___healthy",
+      "species": "Apple",
+      "disease": "Healthy",
+      "samples": 5,
+      "test_samples": 1
+    },
+    {
+      "folder": "Potato___Early_blight",
+      "source_folder": "Potato___Early_blight",
+      "species": "Potato",
+      "disease": "Early Blight",
+      "samples": 7,
+      "test_samples": 1
+    },
+    {
+      "folder": "Potato___Late_blight",
+      "source_folder": "Potato___Late_blight",
+      "species": "Potato",
+      "disease": "Late Blight",
+      "samples": 7,
+      "test_samples": 1
+    },
+    {
+      "folder": "Potato___healthy",
+      "source_folder": "Potato___healthy",
+      "species": "Potato",
+      "disease": "Healthy",
+      "samples": 6,
+      "test_samples": 1
+    },
+    {
+      "folder": "Pepper___Bacterial_spot",
+      "source_folder": "Pepper,_bell___Bacterial_spot",
+      "species": "Pepper",
+      "disease": "Bacterial Spot",
+      "samples": 10,
+      "test_samples": 2
+    },
+    {
+      "folder": "Pepper___healthy",
+      "source_folder": "Pepper,_bell___healthy",
+      "species": "Pepper",
+      "disease": "Healthy",
+      "samples": 10,
+      "test_samples": 2
+    }
+  ]
+}

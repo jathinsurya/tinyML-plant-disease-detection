@@ -1,0 +1,62 @@
+{
+  "model_name": "small_cnn_96",
+  "model_path": "..\\models\\baseline\\small_cnn_96.keras",
+  "test_set_size": 821,
+  "accuracy": 0.4263,
+  "macro_precision": 0.2504,
+  "macro_recall": 0.3218,
+  "macro_f1": 0.2563,
+  "mean_confidence": 0.3488,
+  "per_class": {
+    "Healthy": {
+      "precision": 0.6226,
+      "recall": 0.4125,
+      "f1": 0.4962,
+      "support": 240
+    },
+    "Early_Blight": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 150
+    },
+    "Late_Blight": {
+      "precision": 0.3792,
+      "recall": 0.8746,
+      "f1": 0.529,
+      "support": 287
+    },
+    "Leaf_Mold": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 144
+    }
+  },
+  "confusion_matrix": [
+    [
+      99,
+      0,
+      141,
+      0
+    ],
+    [
+      8,
+      0,
+      142,
+      0
+    ],
+    [
+      36,
+      0,
+      251,
+      0
+    ],
+    [
+      16,
+      0,
+      128,
+      0
+    ]
+  ]
+}

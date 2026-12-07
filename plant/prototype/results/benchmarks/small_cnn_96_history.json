@@ -1,0 +1,27 @@
+{
+  "arch": "small_cnn",
+  "img_size": 96,
+  "epochs_run": 1,
+  "train_time_sec": 28.5,
+  "final_val_accuracy": 0.4277,
+  "best_val_accuracy": 0.4277,
+  "model_size_bytes": 385307,
+  "model_size_mb": 0.37,
+  "history": {
+    "loss": [
+      1.3355
+    ],
+    "accuracy": [
+      0.3408
+    ],
+    "val_loss": [
+      1.2785
+    ],
+    "val_accuracy": [
+      0.4277
+    ],
+    "lr": [
+      0.001
+    ]
+  }
+}

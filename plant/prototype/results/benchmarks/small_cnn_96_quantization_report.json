@@ -1,0 +1,13 @@
+{
+  "model_name": "small_cnn_96",
+  "img_size": 96,
+  "original_size_bytes": 385307,
+  "original_size_kb": 376.3,
+  "quantized_size_bytes": 35976,
+  "quantized_size_kb": 35.1,
+  "compression_ratio": 10.71,
+  "quantized_test_accuracy": 0.4324,
+  "test_samples_evaluated": 821,
+  "fits_esp32_flash_budget": true,
+  "esp32_flash_budget_kb": 1024
+}

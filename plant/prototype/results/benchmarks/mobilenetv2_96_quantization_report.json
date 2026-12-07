@@ -1,0 +1,13 @@
+{
+  "model_name": "mobilenetv2_96",
+  "img_size": 96,
+  "original_size_bytes": 9632641,
+  "original_size_kb": 9406.9,
+  "quantized_size_bytes": 2717112,
+  "quantized_size_kb": 2653.4,
+  "compression_ratio": 3.55,
+  "quantized_test_accuracy": 0.8429,
+  "test_samples_evaluated": 821,
+  "fits_esp32_flash_budget": false,
+  "esp32_flash_budget_kb": 1024
+}
