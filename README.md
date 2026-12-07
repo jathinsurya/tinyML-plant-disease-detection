@@ -302,13 +302,7 @@ Copy the resulting `.tflite` artifact to `plant\prototype\backend\model\plant_di
 
 ---
 
-## 👥 Project Team (Group 17)
 
-| Member | Student ID | Primary Focus Areas |
-| :--- | :---: | :--- |
-| **K Jathin Surya** | `S20240010113` | ML Training, INT8 Quantization, Evaluation & System Integration |
-| **Harshaveer** | `S20240010061` | Problem Formulation, Dataset Curation & Validation Analysis |
-| **Bhavani Prasad** | `S20240010254` | ESP32-CAM Firmware, Flask API, SQLite & Dashboard Workflow |
 
 ---
 
